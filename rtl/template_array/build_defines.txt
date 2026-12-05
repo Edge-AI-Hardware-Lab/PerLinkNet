@@ -1,0 +1,3 @@
+`define P3_TPL
+`define N_INST           32
+`define N_INST_LOG        6
